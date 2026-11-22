@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "active_period": null,
+  "periods": {
+    "period-004": {
+      "title": "Gemma 4 and EmbeddingGemma 2 dual GPU router",
+      "status": "open",
+      "opened_at_utc": "2026-11-12T11:40:24.826714+00:00",
+      "directory": "experiments/period-004",
+      "note": "Only the joint serving experiment is included. The rest of this period belongs to local-llm-benchmarks."
+    }
+  }
+}
