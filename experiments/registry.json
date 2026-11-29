@@ -8,6 +8,12 @@
       "opened_at_utc": "2026-11-12T11:40:24.826714+00:00",
       "directory": "experiments/period-004",
       "note": "Only the joint serving experiment is included. The rest of this period belongs to local-llm-benchmarks."
+    },
+    "period-009": {
+      "title": "Japanese text embedding quality and performance on tufa15",
+      "status": "open",
+      "opened_at_utc": "2026-11-29T12:16:15.745233+00:00",
+      "directory": "experiments/period-009"
     }
   }
 }
