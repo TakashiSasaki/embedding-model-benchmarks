@@ -19,8 +19,9 @@ from urllib.parse import urlencode
 
 
 ROOT = Path(__file__).resolve().parents[1]
-SERVER = ROOT.parent / "bin" / "b11960-cuda12.4" / "llama-server.exe"
-SERVICE = ROOT.parent / "serving" / "gemma4-e4b-mtp"
+WORKSPACE = Path(os.environ.get("LOCAL_LLM_WORKSPACE", "C:/LocalLLM" if os.name == "nt" else ROOT.parent))
+SERVER = WORKSPACE / "bin" / "b11960-cuda12.4" / "llama-server.exe"
+SERVICE = WORKSPACE / "serving" / "gemma4-e4b-mtp"
 CHAT = "gemma-4-e4b-mtp"
 EMBED = "embeddinggemma-2"
 HOST = "http://127.0.0.1:18083"

@@ -7,7 +7,8 @@ param(
 
 $ErrorActionPreference = 'Stop'
 $repository = (Resolve-Path -LiteralPath (Join-Path $PSScriptRoot '..\..')).Path
-if (-not $Workspace) { $Workspace = Split-Path -Parent $repository }
+if (-not $Workspace) { $Workspace = $env:LOCAL_LLM_WORKSPACE }
+if (-not $Workspace) { $Workspace = if ($IsWindows) { 'C:\LocalLLM' } else { Split-Path -Parent $repository } }
 $Workspace = (Resolve-Path -LiteralPath $Workspace).Path
 $stateDirectory = Join-Path $Workspace 'serving\gemma-dual-gpu'
 $runtime = Join-Path $Workspace 'bin\b11960-cuda12.4\llama-server.exe'
